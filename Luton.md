@@ -6,9 +6,10 @@ A town in the Shadowfell known for being so close to [[Ravenloft]] you can smell
    - [[The Sly Wizard]] - An aristocrat's mansion turned into an inn, tavern, and place of leisure by [[Kenslo]].
 
 #####    Shrines and Government
-   - [[Hangman's Tower]] - A mysterious tower said to be haunted.
    - [[Shrine to the Raven Queen]] - A Shrine to the Raven Queen.
-   - [[Temple of Shar]] - A temple dedicated to Shar.   
+   - [[Temple of Shar]] - A temple dedicated to Shar.
+   - [[Hangman's Tower]] - A mysterious tower said to be haunted.
+   - [[Luton Cemetery]] - A local cemetery where the dead are buried, and occasional rise again.
 
 #####    Shops
    - [[Hese Majesty's Masonry]] - A mason store front, run by [[Hese Humbug]]
